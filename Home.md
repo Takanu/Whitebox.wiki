@@ -1,1 +1,1 @@
-Welcome to the Whitebox wiki!
+This is going to take a bit to populate, hold on!
