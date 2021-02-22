@@ -10,3 +10,5 @@ https://github.com/blackears/blenderStairs
 https://docs.blender.org/manual/en/latest/addons/add_mesh/archipack.html
 
 https://github.com/Pullusb/TapTapSwap
+
+https://github.com/nutti/Magic-UV & https://github.com/SavMartin/TexTools-Blender to make best use of UV mapping capabilities.
